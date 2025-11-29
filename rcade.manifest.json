@@ -1,0 +1,15 @@
+{
+  "name": "newgameid",
+  "display_name": "newgamename",
+  "description": "newgamedesc",
+  "visibility": "public",
+  "authors": {
+    "display_name": "newauthorname"
+  },
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
